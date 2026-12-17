@@ -1,0 +1,10 @@
+,0
+id,int64
+timestamp,str
+category,str
+x1,str
+x2,float64
+x3,float64
+x4,float64
+x5,float64
+y,float64
